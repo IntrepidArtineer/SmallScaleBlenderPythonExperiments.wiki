@@ -1,0 +1,1 @@
+1. You can get the full name of a value in Blender 2.81 by pressing CTRL Shift Alt C while hovering over the target. This will yield results like bpy.data.objects["Cube"].location[0]
