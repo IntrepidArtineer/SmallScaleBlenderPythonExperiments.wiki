@@ -7,3 +7,5 @@ https://blenderartists.org/t/creating-collectionproperties-for-custom-uilist-cla
 https://blender.stackexchange.com/questions/39127/how-to-put-together-a-driver-with-python
 
 https://blender.stackexchange.com/questions/58886/how-can-i-modify-drivers-properties-via-python-in-blender
+
+https://github.com/WaveShapePlay/ArduinoPySerial_LearningSeries
