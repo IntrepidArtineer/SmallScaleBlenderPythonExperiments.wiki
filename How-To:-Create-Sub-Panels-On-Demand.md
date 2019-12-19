@@ -2,7 +2,7 @@ To do: Write a better explanation
 
 [Get the code from here](https://github.com/IntrepidArtineer/SmallScaleBlenderPythonExperiments/blob/master/pysubpanelbox.py)
 
-You can't use the built-in Blender Panel class dynamically with any kind of ease since you can only add Sub-Panels by declaring them. BUT! You can create Layout Boxes that do almost exactly what one might use Sub-Panels for (Showing/Hiding large numbers of things in an area).
+You can't use the built-in Blender Panel class dynamically with any kind of ease since you can only add Sub-Panels by declaring them. BUT! You **can** create Layout Boxes that do almost exactly what one might use Sub-Panels for (Showing/Hiding large numbers of things in an area).
 
 The basic idea is to:
 1. Add a Layout.box() where you would want a Sub-Panel
